@@ -6,7 +6,3 @@ import {
   "Kaida-Amethyst/math",
   "moonbitlang/x/fs",
 }
-
-options(
-  "is-main": false,
-)
